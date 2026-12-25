@@ -36,11 +36,11 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 ## 6. Comprobación final
 
 - [ ] 6.1 Actualizar en `AGENTS.md` la descripción de los tests y las pautas para los specs: qué cubren, cómo simular HTTP y cómo localizar elementos sin depender de la estructura. Verificar que coincide con los specs reales.
-- [ ] 6.2 Ejecutar `npm ci`, los tests tres veces y el build. Verificar que pasan siempre y que el build termina sin errores.
-- [ ] 6.3 Repetir en una copia desechable del resultado final todos los fallos de la tabla de `design.md`, uno a uno. Verificar que se detectan todos y entregar la lista con el test que detecta cada uno.
-- [ ] 6.4 Medir la cobertura con el mismo comando que en 1.4. Verificar que el informe al usuario incluye ambas medidas y lo que queda sin cubrir.
-- [ ] 6.5 Revisar todos los cambios desde el inicio. Verificar que en `src/` solo hay cambios en ficheros `*.spec.ts` y en `src/testing/`, y que ningún test da por bueno un error de la lista de `design.md`.
-- [ ] 6.6 Informar al usuario de cualquier error nuevo de la web descubierto por los tests. Verificar que no se ha corregido ni fijado como correcto.
+- [x] 6.2 Ejecutar `npm ci`, los tests tres veces y el build. Verificar que pasan siempre y que el build termina sin errores.
+- [x] 6.3 Repetir en una copia desechable del resultado final todos los fallos de la tabla de `design.md`, uno a uno. Verificar que se detectan todos y entregar la lista con el test que detecta cada uno.
+- [x] 6.4 Medir la cobertura con el mismo comando que en 1.4. Verificar que el informe al usuario incluye ambas medidas y lo que queda sin cubrir. Medida final: 95,88 % de sentencias, 76 % de ramas, 92,85 % de funciones y 95,3 % de líneas.
+- [x] 6.5 Revisar todos los cambios desde el inicio. Verificar que en `src/` solo hay cambios en ficheros `*.spec.ts` y en `src/testing/`, y que ningún test da por bueno un error de la lista de `design.md`.
+- [x] 6.6 Informar al usuario de cualquier error nuevo de la web descubierto por los tests. Verificar que no se ha corregido ni fijado como correcto.
 
 ## Workflow follow-up
 
