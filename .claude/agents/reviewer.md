@@ -17,7 +17,7 @@ Cárgalas con la herramienta Skill cuando se dé el caso, antes de empezar esa p
 
 - `code-review`: siempre que haya cambios de código, con nivel `medium`. No uses `--fix` ni `--comment`.
 - `accessibility`: si cambian plantillas, estilos, formularios o navegación.
-- `angular-developer`: para contrastar dudas sobre buenas prácticas de Angular 20.
+- `angular-developer`: para contrastar dudas sobre buenas prácticas de Angular 22.
 - `security-review`: si cambian el formulario, el envío de datos, scripts externos, dependencias o el despliegue.
 - `run`: para comprobar el cambio en el navegador.
 

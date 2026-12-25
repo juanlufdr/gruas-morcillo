@@ -50,7 +50,7 @@ npm run build    # producción, en dist/gm-web/browser
 npm test -- --watch=false --browsers=ChromeHeadless
 ```
 
-- El despliegue usa Node 20.
+- El despliegue usa Node 24.15 o posterior.
 - Los tests son básicos: casi todos comprueban solo que el componente se crea. Que pasen no sustituye a probar la web en el navegador.
 - En los specs, usa `provideRouter([])` si el componente tiene enlaces y `provideHttpClientTesting()` si hace peticiones.
 - No hay linter ni tests e2e.
@@ -58,7 +58,7 @@ npm test -- --watch=false --browsers=ChromeHeadless
 
 ## Arquitectura
 
-- Angular 20 con componentes standalone, SCSS y TypeScript estricto. No hay SSR.
+- Angular 22 con componentes standalone, SCSS y TypeScript estricto. No hay SSR.
 - Se mantienen **varias páginas**; no las unifiques en una sola con scroll. Cada ruta se carga de forma diferida en `src/app/app.routes.ts`.
 - Las rutas usan hash (`/#/contact`). No lo cambies sin preparar también S3 y las URL canónicas.
 - Cada página define su SEO en `ngOnInit` con `MetaService.updateSeo()`. Las constantes están en `seo.constants.ts`.

@@ -30,7 +30,7 @@ Nunca se envía el formulario de verdad: toda petición a `formsubmit.co` se int
 ## 5. Despliegue y documentación
 
 - [x] 5.1 Cambiar `node-version` a `"^24.15.0"` en `.github/workflows/deploy.yaml`. Verificar en local, con una versión de Node dentro de ese rango, que `npm ci` y `npm run build -- --configuration production` terminan sin errores.
-- [ ] 5.2 Actualizar las menciones de versión en `AGENTS.md` (Node y Angular), `.claude/agents/developer.md` (dos menciones a Angular 20), `.claude/agents/reviewer.md` y `README.md`. Mantener las normas sobre Karma y Vitest. Verificar que una búsqueda de "Angular 20", "Node 20" y "20.0.5" en esos ficheros no da resultados.
+- [x] 5.2 Actualizar las menciones de versión en `AGENTS.md` (Node y Angular), `.claude/agents/developer.md` (dos menciones a Angular 20), `.claude/agents/reviewer.md` y `README.md`. Mantener las normas sobre Karma y Vitest. Verificar que una búsqueda de "Angular 20", "Node 20" y "20.0.5" en esos ficheros no da resultados.
 
 ## 6. Comprobación en el navegador
 
