@@ -1,3 +1,4 @@
+import { provideRouter } from '@angular/router';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { LegalNotice } from './legal-notice';
@@ -9,7 +10,7 @@ describe('LegalNotice', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [LegalNotice],
-      declarations: [LegalNotice], // Ensure the component is declared
+      providers: [provideRouter([])],
     }).compileComponents();
 
     fixture = TestBed.createComponent(LegalNotice);

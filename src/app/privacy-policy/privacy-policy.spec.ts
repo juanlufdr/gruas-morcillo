@@ -9,7 +9,6 @@ describe('PrivacyPolicy', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [PrivacyPolicy],
-      declarations: [PrivacyPolicy], // Ensure the component is declared
     }).compileComponents();
 
     fixture = TestBed.createComponent(PrivacyPolicy);
