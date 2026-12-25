@@ -19,9 +19,9 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 
 ## 3. Formulario
 
-- [ ] 3.1 Probar la validación: el formulario vacío muestra los cuatro errores y no envía; un email mal escrito muestra su error y tampoco envía. Verificar en la copia que falla al quitar cada validación y al enviar sin validar.
-- [ ] 3.2 Probar el envío correcto: una sola petición POST a FormSubmit, con el email de `AGENTS.md` como destino y los datos escritos; después, los campos quedan vacíos y sin errores. Verificar en la copia que falla al omitir el mensaje, al cambiar el destino y al no vaciar.
-- [ ] 3.3 Probar el error de envío: los datos se conservan y se puede volver a enviar. Verificar en la copia que falla si el formulario se vacía tras el error.
+- [x] 3.1 Probar la validación: el formulario vacío muestra los cuatro errores y no envía; un email mal escrito muestra su error y tampoco envía. Verificar en la copia que falla al quitar cada validación y al enviar sin validar.
+- [x] 3.2 Probar el envío correcto: una sola petición POST a FormSubmit, con el email de `AGENTS.md` como destino y los datos escritos; después, los campos quedan vacíos y sin errores. Verificar en la copia que falla al omitir el mensaje, al cambiar el destino y al no vaciar.
+- [x] 3.3 Probar el error de envío: los datos se conservan y se puede volver a enviar. Verificar en la copia que falla si el formulario se vacía tras el error.
 
 ## 4. Navegación
 
