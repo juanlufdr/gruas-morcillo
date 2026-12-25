@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { MetaService } from '../services/meta';
 import {
   buildCanonicalUrl,
@@ -10,6 +10,7 @@ import {
   selector: 'app-cookie-policy',
   imports: [],
   templateUrl: './cookie-policy.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './cookie-policy.scss',
 })
 export class CookiePolicy implements OnInit {

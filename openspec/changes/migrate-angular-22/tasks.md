@@ -23,9 +23,9 @@ Nunca se envía el formulario de verdad: toda petición a `formsubmit.co` se int
 
 ## 4. Angular 22
 
-- [ ] 4.1 Ejecutar `npx ng update @angular/core@22 @angular/cli@22`, con `--allow-dirty` si hace falta y sin migraciones opcionales. Verificar con `npx ng version` que todo Angular está en la versión 22 y TypeScript en la 6.0.
-- [ ] 4.2 Revisar los cambios de las migraciones. Verificar que los 11 componentes tienen `ChangeDetectionStrategy.Eager`, que `app.config.ts` usa `provideHttpClient(withXhr())` y que el builder de tests sigue siendo Karma.
-- [ ] 4.3 Ejecutar los tests y el build. Verificar que pasan 14 de 14, que no hay errores ni avisos nuevos y que el CSS compilado sigue siendo idéntico al de 1.3.
+- [x] 4.1 Ejecutar `npx ng update @angular/core@22 @angular/cli@22`, con `--allow-dirty` si hace falta y sin migraciones opcionales. Verificar con `npx ng version` que todo Angular está en la versión 22 y TypeScript en la 6.0.
+- [x] 4.2 Revisar los cambios de las migraciones. Verificar que los 11 componentes tienen `ChangeDetectionStrategy.Eager`, que `app.config.ts` usa `provideHttpClient(withXhr())` y que el builder de tests sigue siendo Karma.
+- [x] 4.3 Ejecutar los tests y el build. Verificar que pasan 14 de 14, que no hay errores ni avisos nuevos y que el CSS compilado sigue siendo idéntico al de 1.3.
 
 ## 5. Despliegue y documentación
 

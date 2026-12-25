@@ -5,6 +5,7 @@ import {
   inject,
   OnInit,
   ViewChild,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
@@ -17,6 +18,7 @@ import { Footer } from './footer/footer';
   standalone: true,
   imports: [RouterOutlet, Header, Footer],
   templateUrl: './app.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.scss',
 })
 export class App implements AfterViewInit {

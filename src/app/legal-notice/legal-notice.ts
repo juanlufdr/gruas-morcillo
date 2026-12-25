@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { MetaService } from '../services/meta';
 import {
@@ -11,6 +11,7 @@ import {
   selector: 'app-legal-notice',
   imports: [RouterLink],
   templateUrl: './legal-notice.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './legal-notice.scss',
 })
 export class LegalNotice implements OnInit {

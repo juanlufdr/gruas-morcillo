@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { MetaService } from '../services/meta';
 import {
   buildCanonicalUrl,
@@ -12,6 +12,7 @@ import {
   imports: [],
   standalone: true,
   templateUrl: './fleet.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './fleet.scss',
 })
 export class Fleet implements OnInit {
