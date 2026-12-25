@@ -51,7 +51,7 @@ npm test -- --watch=false
 ```
 
 - El despliegue usa Node 24.15 o posterior.
-- Los tests usan Vitest con jsdom (`ng test`). Cubren los teléfonos y WhatsApp, los servicios de la portada, la validación y el envío del formulario, las rutas y la redirección inicial, el menú móvil, la galería y el SEO de cada página. Del resto solo comprueban que el componente se crea.
+- Los tests usan Vitest con jsdom (`ng test`). Cubren el teléfono principal y WhatsApp en la portada, ese teléfono en Contacto, los servicios de la portada, la validación y el envío del formulario, las rutas y la redirección inicial, el menú móvil, la galería y el SEO de cada página. Del resto solo comprueban que el componente se crea.
 - jsdom no calcula la maquetación ni aplica el diseño adaptable: que los tests pasen no sustituye a probar la web en el navegador.
 - En los specs, usa `provideRouter([])` si el componente tiene enlaces (o las rutas reales si pruebas la navegación) y `provideHttpClientTesting()` si puede hacer peticiones. Simula las respuestas con `HttpTestingController` y termina cada test con `verify()`, dentro del propio test: si falla en `afterEach`, arrastra a los tests siguientes.
 - Localiza los elementos por su texto visible y los campos por `formControlName`, con `src/testing/dom.ts`, sin depender de etiquetas HTML ni de clases BEM. Las excepciones son la hamburguesa (no tiene texto) y las fotos de la galería (se toman las `<img>` en orden: la grande y luego las miniaturas).
