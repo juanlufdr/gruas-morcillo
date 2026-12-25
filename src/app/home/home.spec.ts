@@ -63,6 +63,16 @@ describe('Home', () => {
   });
 
   describe('contact controls', () => {
+    /** Número marcado, sin contar otros datos como el texto del mensaje. */
+    function phoneNumberOf(destination: string): string {
+      const url = new URL(destination);
+      const number =
+        url.hostname === 'api.whatsapp.com'
+          ? (url.searchParams.get('phone') ?? '')
+          : url.pathname;
+      return number.replace(/\D/g, '');
+    }
+
     /** A dónde lleva un control, sea un enlace o un botón. */
     function destinationOf(label: string): string {
       const control = byText(page, label);
@@ -87,14 +97,14 @@ describe('Home', () => {
       const destination = destinationOf('Contactar por teléfono');
 
       expect(destination).toMatch(/^tel:/);
-      expect(destination.replace(/\D/g, '')).toBe('34637143694');
+      expect(phoneNumberOf(destination)).toBe('34637143694');
     });
 
     it('should open WhatsApp with the main phone number', () => {
       const destination = destinationOf('Contactar por WhatsApp');
 
       expect(destination).toMatch(/^https:\/\/(wa\.me|api\.whatsapp\.com)\//);
-      expect(destination.replace(/\D/g, '')).toBe('34637143694');
+      expect(phoneNumberOf(destination)).toBe('34637143694');
     });
   });
 });

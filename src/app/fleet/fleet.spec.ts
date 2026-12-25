@@ -23,9 +23,14 @@ describe('Fleet', () => {
     fixture.detectChanges();
   });
 
+  // Solo el nombre: las miniaturas pueden usar ficheros de otra carpeta.
+  function fileName(image: Element): string {
+    return image.getAttribute('src')!.split('/').pop()!;
+  }
+
   // La primera imagen es la foto grande; las demás, las miniaturas.
-  function photo(): string | null {
-    return page.querySelectorAll('img')[0].getAttribute('src');
+  function photo(): string {
+    return fileName(page.querySelectorAll('img')[0]);
   }
 
   function thumbnails(): HTMLImageElement[] {
@@ -33,8 +38,8 @@ describe('Fleet', () => {
   }
 
   /** Foto de la miniatura en esa posición; -1 es la última. */
-  function thumbnailPhoto(index: number): string | null {
-    return thumbnails().at(index)!.getAttribute('src');
+  function thumbnailPhoto(index: number): string {
+    return fileName(thumbnails().at(index)!);
   }
 
   function click(element: HTMLElement): void {

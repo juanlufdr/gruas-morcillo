@@ -2,8 +2,17 @@
  * Búsquedas para los tests. No dependen de la etiqueta HTML ni de las clases,
  * para que sigan valiendo al cambiar la estructura de una plantilla.
  */
+/** Texto con los nodos separados: dos elementos contiguos no se unen. */
 export function visibleText(element: Element): string {
-  return (element.textContent ?? '').replace(/\s+/g, ' ').trim();
+  const walker = element.ownerDocument.createTreeWalker(
+    element,
+    NodeFilter.SHOW_TEXT,
+  );
+  const parts: string[] = [];
+  while (walker.nextNode()) {
+    parts.push(walker.currentNode.textContent ?? '');
+  }
+  return parts.join(' ').replace(/\s+/g, ' ').trim();
 }
 
 /** Elementos más internos que contienen el texto. */
