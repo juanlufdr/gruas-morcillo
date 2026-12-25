@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "c668809f5df57feb87cc06f1bc37fb340d1d92e26bacb6edbeab9258d22e76a5",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "angular-developer": {
+      "commit": "70ea353a47673476d46724308220a7db1747e77d",
+      "computedHash": "9b35012ac0bdd4c4c311016b29fecb6cb88a86c344dad3372993dbcaf96b9640",
+      "skillPath": "skills/dev-skills/angular-developer/SKILL.md",
+      "source": "angular/angular",
+      "sourceType": "github"
+    },
+    "angular-new-app": {
+      "commit": "70ea353a47673476d46724308220a7db1747e77d",
+      "computedHash": "0be79572cc707eaf995feb4f3d767594765656edc5deda33b9afa5c7bb177d00",
+      "skillPath": "skills/dev-skills/angular-new-app/SKILL.md",
+      "source": "angular/angular",
+      "sourceType": "github"
+    },
+    "responsive-design": {
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "computedHash": "3ff2c1acd7067b5fbd30dc370364054f7d470d26e288cf3d454fed457478cdc0",
+      "skillPath": "plugins/ui-design/skills/responsive-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

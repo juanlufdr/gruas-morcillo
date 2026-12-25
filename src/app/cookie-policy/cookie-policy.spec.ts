@@ -9,7 +9,6 @@ describe('CookiePolicy', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [CookiePolicy],
-      declarations: [CookiePolicy], // Ensure the component is declared
     }).compileComponents();
 
     fixture = TestBed.createComponent(CookiePolicy);
