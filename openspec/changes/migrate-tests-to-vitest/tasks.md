@@ -12,10 +12,10 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 
 ## 2. Contacto y portada
 
-- [ ] 2.1 Crear `src/testing/dom.ts` con la búsqueda por texto visible y por campo. Verificar que los tests de 2.2 la usan y que el build de producción no la incluye.
-- [ ] 2.2 Probar en `home.spec.ts` que los controles de teléfono y WhatsApp llevan al 34637143694, sean botones o enlaces. Verificar en la copia que cada test falla al cambiar un dígito.
-- [ ] 2.3 Probar en `home.spec.ts` que la portada pide `services.json` y muestra el título y la descripción de cada servicio al llegar la respuesta. Verificar en la copia los tres fallos de portada de `design.md`, incluido no asignar `services`.
-- [ ] 2.4 Probar en `contact.spec.ts` que la página muestra el 637143694, sin exigir WhatsApp. Verificar en la copia que el test falla al cambiar un dígito.
+- [x] 2.1 Crear `src/testing/dom.ts` con la búsqueda por texto visible y por campo. Verificar que los tests de 2.2 la usan y que el build de producción no la incluye.
+- [x] 2.2 Probar en `home.spec.ts` que los controles de teléfono y WhatsApp llevan al 34637143694, sean botones o enlaces. Verificar en la copia que cada test falla al cambiar un dígito.
+- [x] 2.3 Probar en `home.spec.ts` que la portada pide `services.json` y muestra el título y la descripción de cada servicio al llegar la respuesta. Verificar en la copia los tres fallos de portada de `design.md`, incluido no asignar `services`.
+- [x] 2.4 Probar en `contact.spec.ts` que la página muestra el 637143694, sin exigir WhatsApp. Verificar en la copia que el test falla al cambiar un dígito.
 
 ## 3. Formulario
 
