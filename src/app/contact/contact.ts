@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { Component, inject, OnInit } from '@angular/core';
 import {
   FormBuilder,
@@ -18,7 +17,7 @@ import {
 
 @Component({
   selector: 'app-contact',
-  imports: [ReactiveFormsModule, CommonModule, RouterLink],
+  imports: [ReactiveFormsModule, RouterLink],
   standalone: true,
   templateUrl: './contact.html',
   styleUrl: './contact.scss',

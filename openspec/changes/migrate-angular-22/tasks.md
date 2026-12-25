@@ -17,9 +17,9 @@ Nunca se envía el formulario de verdad: toda petición a `formsubmit.co` se int
 
 ## 3. Angular 21
 
-- [ ] 3.1 Ejecutar `npx ng update @angular/core@21 @angular/cli@21`, con `--allow-dirty` si hay cambios sin guardar en git. Verificar con `npx ng version` que todo Angular está en la versión 21 y TypeScript en la 5.9.
-- [ ] 3.2 Revisar las plantillas migradas de contacto, portada y flota y corregir solo la sangría y las líneas vacías que deja la migración. Verificar que no quedan `*ngIf` ni `*ngFor` fuera de comentarios y que los textos no han cambiado.
-- [ ] 3.3 Ejecutar los tests y el build. Verificar que pasan 14 de 14, que no hay errores y que el CSS compilado con el Sass instalado sigue siendo idéntico al de 1.3.
+- [x] 3.1 Ejecutar `npx ng update @angular/core@21 @angular/cli@21`, con `--allow-dirty` si hay cambios sin guardar en git. Verificar con `npx ng version` que todo Angular está en la versión 21 y TypeScript en la 5.9.
+- [x] 3.2 Revisar las plantillas migradas de contacto, portada y flota y corregir solo la sangría y las líneas vacías que deja la migración. Verificar que no quedan `*ngIf` ni `*ngFor` fuera de comentarios y que los textos no han cambiado.
+- [x] 3.3 Ejecutar los tests y el build. Verificar que pasan 14 de 14, que no hay errores y que el CSS compilado con el Sass instalado sigue siendo idéntico al de 1.3.
 
 ## 4. Angular 22
 

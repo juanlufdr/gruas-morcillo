@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { Component, OnInit, inject } from '@angular/core';
 import { MetaService } from '../services/meta';
 import {
@@ -10,7 +9,7 @@ import {
 
 @Component({
   selector: 'app-fleet',
-  imports: [CommonModule],
+  imports: [],
   standalone: true,
   templateUrl: './fleet.html',
   styleUrl: './fleet.scss',
