@@ -87,6 +87,10 @@ Los mapas de Google se ocultan en las capturas porque su contenido varía. Se co
 
 El plan no añade `.browserslistrc`. En el ensayo, pedir los navegadores mínimos de Angular 20 produjo exactamente los mismos ficheros y un aviso de falta de soporte, así que no aporta nada. Queda por saber si la web funciona con Angular 22 en un iPhone con iOS 16, algo que solo se puede confirmar en un dispositivo o simulador.
 
+Confirmado el 25-12-2026 con `@angular/build` 22.3.2 instalado (`baseline widely available on 2026-05-07`): los mínimos son Chrome, Edge y Firefox 119, y Safari en Mac y en iOS 17.
+
+**Decisión del usuario (25-12-2026):** acepta que iOS 16 (iPhone 8, 8 Plus y X) quede sin soporte oficial.
+
 ## Risks / Trade-offs
 
 - [El aspecto cambia sin que fallen el build ni los tests] → Comparar el CSS compilado y las capturas de las 7 páginas a 3 anchuras.

@@ -34,11 +34,11 @@ Nunca se envía el formulario de verdad: toda petición a `formsubmit.co` se int
 
 ## 6. Comprobación en el navegador
 
-- [ ] 6.1 Repetir las 25 capturas en `/Users/juanluisfragosodelrey/DEV/gm-web-capturas/despues` y compararlas con las de antes. Verificar que no hay diferencias visibles ni desbordamiento horizontal nuevo; explicar cualquier diferencia al usuario.
-- [ ] 6.2 Recorrer la web en el navegador: carga de los servicios, menú móvil, galería, enlaces del pie, mapas y botones de teléfono y WhatsApp. Verificar que funcionan igual que antes y que la consola no muestra errores nuevos.
-- [ ] 6.3 Probar el formulario con la petición interceptada: vacío, envío correcto y error del servidor. Verificar que los datos enviados coinciden con los de 1.3, que se vacía tras el envío correcto y que conserva los datos tras el error.
-- [ ] 6.4 Recorrer con teclado portada, contacto y flota. Verificar que se llega a los mismos controles que antes.
-- [ ] 6.5 Confirmar los navegadores mínimos con la versión instalada de `@angular/build` y comunicar al usuario cuáles quedan fuera, incluidos los iPhone limitados a iOS 16. Verificar que la respuesta del usuario queda anotada en `design.md`.
+- [x] 6.1 Repetir las 25 capturas en `/Users/juanluisfragosodelrey/DEV/gm-web-capturas/despues` y compararlas con las de antes. Verificar que no hay diferencias visibles ni desbordamiento horizontal nuevo; explicar cualquier diferencia al usuario.
+- [x] 6.2 Recorrer la web en el navegador: carga de los servicios, menú móvil, galería, enlaces del pie, mapas y botones de teléfono y WhatsApp. Verificar que funcionan igual que antes y que la consola no muestra errores nuevos.
+- [x] 6.3 Probar el formulario con la petición interceptada: vacío, envío correcto y error del servidor. Verificar que los datos enviados coinciden con los de 1.3, que se vacía tras el envío correcto y que conserva los datos tras el error.
+- [x] 6.4 Recorrer con teclado portada, contacto y flota. Verificar que se llega a los mismos controles que antes.
+- [x] 6.5 Confirmar los navegadores mínimos con la versión instalada de `@angular/build` y comunicar al usuario cuáles quedan fuera, incluidos los iPhone limitados a iOS 16. Verificar que la respuesta del usuario queda anotada en `design.md`.
 
 ## Workflow follow-up
 
