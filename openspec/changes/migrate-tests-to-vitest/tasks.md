@@ -25,13 +25,13 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 
 ## 4. Navegación
 
-- [ ] 4.1 Probar en `app.routes.spec.ts`, con las rutas reales, que las 7 direcciones muestran su página y que la dirección vacía lleva a `/home`. Verificar en la copia que falla al cambiar la redirección y una ruta.
-- [ ] 4.2 Probar el menú móvil: se abre, muestra "Sobre nosotros", "Flota" y "Contacto", y al elegir una opción navega y se cierra. Verificar en la copia que falla si no se abre y si no se cierra.
-- [ ] 4.3 Probar la galería en `fleet.spec.ts`: siguiente, anterior, paso de la última foto a la primera y al revés, y selección de una miniatura. Verificar en la copia los dos fallos de galería de `design.md`.
+- [x] 4.1 Probar en `app.routes.spec.ts`, con las rutas reales, que las 7 direcciones muestran su página y que la dirección vacía lleva a `/home`. Verificar en la copia que falla al cambiar la redirección y una ruta.
+- [x] 4.2 Probar el menú móvil: se abre, muestra "Sobre nosotros", "Flota" y "Contacto", y al elegir una opción navega y se cierra. Verificar en la copia que falla si no se abre y si no se cierra.
+- [x] 4.3 Probar la galería en `fleet.spec.ts`: siguiente, anterior, paso de la última foto a la primera y al revés, y selección de una miniatura. Verificar en la copia los dos fallos de galería de `design.md`.
 
 ## 5. SEO
 
-- [ ] 5.1 Probar en `app.routes.spec.ts` el título, la descripción completa y la URL canónica de las 7 páginas, con los valores escritos en el test. Verificar en la copia que falla al cambiar cada uno de los tres.
+- [x] 5.1 Probar en `app.routes.spec.ts` el título, la descripción completa y la URL canónica de las 7 páginas, con los valores escritos en el test. Verificar en la copia que falla al cambiar cada uno de los tres.
 
 ## 6. Comprobación final
 
