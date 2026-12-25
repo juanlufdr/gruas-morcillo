@@ -8,7 +8,7 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 - [x] 1.2 Añadir `jsdom` y `@vitest/coverage-v8` y quitar los ocho paquetes indicados en `design.md`. Verificar que `npm ls --depth=0` no muestra incompatibilidades y que ni `package.json` ni `package-lock.json` contienen paquetes de Karma o Jasmine.
 - [x] 1.3 Ejecutar `npm test -- --watch=false` y `npm run build`. Verificar que pasan los 14 tests sin haber modificado ningún spec y que el build termina sin errores.
 - [x] 1.4 Medir la cobertura con el comando de `design.md` y anotar los cuatro porcentajes. Verificar que la carpeta `coverage` no aparece en `git status`. Medida inicial: 71 % de sentencias, 64 % de ramas, 30,95 % de funciones y 71,81 % de líneas.
-- [ ] 1.5 Actualizar el comando de tests en `AGENTS.md` y `.claude/agents/developer.md`, la norma de `developer.md` que impone Karma y prohíbe Vitest, y la sección de tests de `README.md`. Quitar de `.vscode/launch.json` la configuración `ng test`, que abre la página de Karma. Verificar que una búsqueda de "karma", "jasmine", "ChromeHeadless" y "9876" no da resultados fuera de `openspec/`, `docs/`, `node_modules/` y las skills.
+- [x] 1.5 Actualizar el comando de tests en `AGENTS.md` y `.claude/agents/developer.md`, la norma de `developer.md` que impone Karma y prohíbe Vitest, y la sección de tests de `README.md`. Quitar de `.vscode/launch.json` la configuración `ng test`, que abre la página de Karma. Verificar que una búsqueda de "karma", "jasmine", "ChromeHeadless" y "9876" no da resultados fuera de `openspec/`, `docs/`, `node_modules/` y las skills.
 
 ## 2. Contacto y portada
 
@@ -35,7 +35,7 @@ Ningún test hace peticiones reales. Los fallos de prueba se introducen solo en 
 
 ## 6. Comprobación final
 
-- [ ] 6.1 Actualizar en `AGENTS.md` la descripción de los tests y las pautas para los specs: qué cubren, cómo simular HTTP y cómo localizar elementos sin depender de la estructura. Verificar que coincide con los specs reales.
+- [x] 6.1 Actualizar en `AGENTS.md` la descripción de los tests y las pautas para los specs: qué cubren, cómo simular HTTP y cómo localizar elementos sin depender de la estructura. Verificar que coincide con los specs reales.
 - [x] 6.2 Ejecutar `npm ci`, los tests tres veces y el build. Verificar que pasan siempre y que el build termina sin errores.
 - [x] 6.3 Repetir en una copia desechable del resultado final todos los fallos de la tabla de `design.md`, uno a uno. Verificar que se detectan todos y entregar la lista con el test que detecta cada uno.
 - [x] 6.4 Medir la cobertura con el mismo comando que en 1.4. Verificar que el informe al usuario incluye ambas medidas y lo que queda sin cubrir. Medida final: 95,88 % de sentencias, 76 % de ramas, 92,85 % de funciones y 95,3 % de líneas.
