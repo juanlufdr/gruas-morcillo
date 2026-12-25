@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { MetaService } from '../services/meta';
 import {
   buildCanonicalUrl,
@@ -10,6 +10,7 @@ import {
   selector: 'app-privacy-policy',
   imports: [],
   templateUrl: './privacy-policy.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './privacy-policy.scss',
 })
 export class PrivacyPolicy implements OnInit {

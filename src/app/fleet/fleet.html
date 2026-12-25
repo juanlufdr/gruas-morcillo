@@ -19,14 +19,15 @@
     </div>
 
     <div class="fleet__carousel__thumbnails">
-      <img
-        *ngFor="let img of images; let i = index"
-        [src]="img.src"
-        [alt]="img.alt"
-        [class.active]="i === currentIndex"
-        (click)="selectImage(i)"
-        class="fleet__carousel__thumbnail"
-      />
+      @for (img of images; track img; let i = $index) {
+        <img
+          [src]="img.src"
+          [alt]="img.alt"
+          [class.active]="i === currentIndex"
+          (click)="selectImage(i)"
+          class="fleet__carousel__thumbnail"
+        />
+      }
     </div>
   </div>
 

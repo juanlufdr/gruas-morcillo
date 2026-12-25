@@ -19,12 +19,13 @@
   <article class="main__services">
     <h1 class="main__services-title">Servicios</h1>
     <div class="main__services__cards">
-      <app-card
-        *ngFor="let service of services"
-        [title]="service.title"
-        [description]="service.description"
-        [icon]="service.icon"
-      ></app-card>
+      @for (service of services; track service) {
+        <app-card
+          [title]="service.title"
+          [description]="service.description"
+          [icon]="service.icon"
+        ></app-card>
+      }
     </div>
   </article>
 </main>

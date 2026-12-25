@@ -1,6 +1,6 @@
 # GmWeb
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.5.
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
 
 ## Development server
 
@@ -38,10 +38,16 @@ This will compile your project and store the build artifacts in the `dist/` dire
 
 ## Running unit tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+To execute unit tests with the [Vitest](https://vitest.dev) test runner (in Node, using jsdom), use the following command:
 
 ```bash
-ng test
+npm test -- --watch=false
+```
+
+Without `--watch=false` the tests run again on every change. To measure coverage:
+
+```bash
+npm test -- --watch=false --coverage --coverage-include "src/app/**/*.ts"
 ```
 
 ## Running end-to-end tests
