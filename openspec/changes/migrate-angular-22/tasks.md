@@ -12,7 +12,7 @@ Nunca se envía el formulario de verdad: toda petición a `formsubmit.co` se int
 ## 2. Preparación con Angular 20
 
 - [x] 2.1 En `header.scss` (`.header-desktop`, `.header-mobile` y `.menu`) y `home.scss` (`.main__first-article h1`), mover las declaraciones sueltas encima del `@media` anidado. Verificar que el CSS compilado es idéntico al de 1.3 y que el build ya no muestra avisos `mixed-decls`.
-- [ ] 2.2 Desinstalar `@angular/cdk`. Verificar que no aparece en `package.json` ni en `src/`, y que el build y los tests pasan.
+- [x] 2.2 Desinstalar `@angular/cdk`. Verificar que no aparece en `package.json` ni en `src/`, y que el build y los tests pasan.
 - [ ] 2.3 Quitar `enableTemplateControlFlow` y el bloque `angularCompilerOptions`, que queda vacío, de `tsconfig.app.json`. Verificar que el build pasa.
 
 ## 3. Angular 21
